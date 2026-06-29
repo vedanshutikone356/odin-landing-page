@@ -1,0 +1,243 @@
+/* RESET — removes default browser spacing */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Sets Roboto as the font for the whole page */
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+
+/* ───────────────────────────
+   HEADER
+─────────────────────────── */
+
+header {
+  background-color: #1F2937;   /* dark background */
+  display: flex;               /* flexbox: puts logo and nav side by side */
+  justify-content: space-between; /* logo on left, nav on right */
+  align-items: center;         /* vertically centered */
+  padding: 20px 100px;         /* top-bottom: 20px, left-right: 100px */
+}
+
+.logo {
+  color: #F9FAF8;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+nav {
+  display: flex;   /* puts nav links side by side */
+  gap: 24px;       /* space between each link */
+}
+
+nav a {
+  color: #E5E7EB;
+  font-size: 18px;
+  text-decoration: none;  /* removes underline from links */
+}
+
+nav a:hover {
+  color: #F9FAF8;  /* link gets brighter when you hover */
+}
+
+
+/* ───────────────────────────
+   HERO SECTION
+─────────────────────────── */
+
+.hero {
+  background-color: #1F2937;
+  display: flex;              /* text and image side by side */
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  padding: 80px 100px;
+}
+
+.hero-text {
+  flex: 1;           /* takes up available space */
+  max-width: 480px;  /* won't grow wider than this */
+}
+
+.hero-text h1 {
+  color: #F9FAF8;
+  font-size: 48px;
+  font-weight: 900;   /* extra bold */
+  line-height: 1.15;  /* space between lines */
+  margin-bottom: 16px;
+}
+
+.hero-text p {
+  color: #E5E7EB;
+  font-size: 18px;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+.btn-primary {
+  background-color: #3882F6;  /* blue button */
+  color: #F9FAF8;
+  border: none;
+  border-radius: 6px;         /* rounded corners */
+  padding: 10px 30px;
+  font-size: 16px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  cursor: pointer;            /* shows hand cursor on hover */
+}
+
+.btn-primary:hover {
+  background-color: #2563eb;  /* slightly darker blue on hover */
+}
+
+.hero-image {
+  width: 300px;
+  height: 200px;
+  background-color: #6B7280;  /* gray placeholder box */
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #E5E7EB;
+  font-size: 14px;
+  flex-shrink: 0;  /* won't shrink when screen is small */
+}
+
+
+/* ───────────────────────────
+   INFO / CARDS SECTION
+─────────────────────────── */
+
+.info {
+  background-color: #ffffff;
+  padding: 80px 100px;
+  text-align: center;
+}
+
+.info h2 {
+  font-size: 36px;
+  font-weight: 900;
+  color: #1F2937;
+  margin-bottom: 48px;
+}
+
+.cards {
+  display: flex;          /* 4 cards side by side */
+  justify-content: center;
+  gap: 40px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;  /* box on top, text below */
+  align-items: center;
+  gap: 12px;
+  width: 140px;
+}
+
+.card-box {
+  width: 120px;
+  height: 120px;
+  border: 3px solid #3882F6;  /* blue border box */
+  border-radius: 10px;
+}
+
+.card p {
+  font-size: 13px;
+  color: #6B7280;
+  line-height: 1.4;
+}
+
+
+/* ───────────────────────────
+   QUOTE SECTION
+─────────────────────────── */
+
+.quote {
+  background-color: #E5E7EB;  /* light gray background */
+  padding: 80px 200px;
+}
+
+.quote blockquote {
+  font-size: 36px;
+  font-weight: 300;   /* thin/light text */
+  font-style: italic;
+  color: #1F2937;
+  line-height: 1.4;
+  margin-bottom: 16px;
+}
+
+.quote cite {
+  display: block;       /* puts it on its own line */
+  text-align: right;    /* pushes author name to the right */
+  font-size: 18px;
+  font-weight: 700;
+  font-style: normal;
+  color: #1F2937;
+}
+
+
+/* ───────────────────────────
+   CALL TO ACTION SECTION
+─────────────────────────── */
+
+.cta {
+  background-color: #ffffff;
+  padding: 60px 100px;
+}
+
+.cta-inner {
+  background-color: #3882F6;  /* blue box */
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;  /* text on left, button on right */
+  align-items: center;
+  padding: 40px 64px;
+}
+
+.cta-text h3 {
+  color: #F9FAF8;
+  font-size: 20px;
+  font-weight: 900;
+  margin-bottom: 6px;
+}
+
+.cta-text p {
+  color: #E5E7EB;
+  font-size: 14px;
+}
+
+.btn-outline {
+  background-color: transparent;  /* see-through background */
+  color: #F9FAF8;
+  border: 2px solid #F9FAF8;     /* white border */
+  border-radius: 6px;
+  padding: 10px 28px;
+  font-size: 16px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;  /* text won't wrap to next line */
+}
+
+.btn-outline:hover {
+  background-color: #F9FAF8;  /* fills white on hover */
+  color: #3882F6;              /* text turns blue on hover */
+}
+
+
+/* ───────────────────────────
+   FOOTER
+─────────────────────────── */
+
+footer {
+  background-color: #1F2937;
+  text-align: center;
+  padding: 24px;
+  color: #E5E7EB;
+  font-size: 14px;
+}
